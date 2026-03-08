@@ -1,0 +1,7 @@
+## Interface: 120000
+## Title: MouseOver
+## Notes: Create mouseover macros for spells
+## Version: 1.0.0
+
+MouseOver.lua
+MouseOverUI.lua
